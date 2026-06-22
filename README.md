@@ -75,8 +75,8 @@ Both services are deployed on Render's free tier.
   `VITE_API_BASE_URL` pointed at the deployed backend URL.
 
 Live URLs:
-- Frontend: _add after deploying_
-- Backend: _add after deploying_
+- Frontend: https://csv-explorer-frontend.onrender.com
+- Backend: https://csv-explorer-backend.onrender.com
 
 ## What I'd do next
 
